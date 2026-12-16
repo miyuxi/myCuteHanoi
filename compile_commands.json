@@ -1,0 +1,50 @@
+[
+  {
+    "file": "draw.c",
+    "arguments": [
+      "/usr/lib64/ccache/gcc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-pedantic",
+      "-std=c23",
+      "draw.c",
+      "-o",
+      "draw.o"
+    ],
+    "directory": "/home/blr/code/c/my_game/hanoi",
+    "output": "draw.o"
+  },
+  {
+    "file": "game.c",
+    "arguments": [
+      "/usr/lib64/ccache/gcc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-pedantic",
+      "-std=c23",
+      "game.c",
+      "-o",
+      "game.o"
+    ],
+    "directory": "/home/blr/code/c/my_game/hanoi",
+    "output": "game.o"
+  },
+  {
+    "file": "main.c",
+    "arguments": [
+      "/usr/lib64/ccache/gcc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-pedantic",
+      "-std=c23",
+      "main.c",
+      "-o",
+      "main.o"
+    ],
+    "directory": "/home/blr/code/c/my_game/hanoi",
+    "output": "main.o"
+  }
+]
